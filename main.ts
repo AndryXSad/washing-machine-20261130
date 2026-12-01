@@ -17,9 +17,20 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const LINE =
-  "You wash your gym clothes on cold because you're scared of shrinking them. I'm scared of what's growing in them.";
+// The line is built from its two beats: the setup (what the owner fears)
+// and the punchline (what the machine fears). Joining them with one space
+// keeps the written text exactly as written.
+const SETUP =
+  "You wash your gym clothes on cold because you're scared of shrinking them.";
+const PUNCH = "I'm scared of what's growing in them.";
+const LINE = `${SETUP} ${PUNCH}`;
+
+// Write the entry text to <outDir>/entry.txt, creating the directory
+// first so the program also works when /output does not exist yet.
+function writeEntry(outDir: string, text: string): void {
+  mkdirSync(outDir, { recursive: true });
+  writeFileSync(join(outDir, "entry.txt"), text, "utf8");
+}
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
-mkdirSync(outDir, { recursive: true });
-writeFileSync(join(outDir, "entry.txt"), LINE, "utf8");
+writeEntry(outDir, LINE);
