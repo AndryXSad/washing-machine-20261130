@@ -8,7 +8,7 @@ The funniest thing a washing machine would say, in one short first-person line. 
 
 ## The line
 
-> You wash your gym clothes on cold because you're scared of shrinking them. I'm scared of what's growing in them.
+> Your toddler put a toy dinosaur in with the towels. I spun it for an hour. It now roars in a British accent and refuses to dry.
 
 (112 characters — chosen by a local tournament over 10 original candidates, scored on the judge's published criteria: voice only a washing machine could have, surprise of the turn, bite of the attitude, laugh lands early, freshness.)
 
